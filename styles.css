@@ -282,6 +282,231 @@ ul {
 .nav-toggle.active span:nth-child(3) {
   transform: translateY(-7px) rotate(-45deg);
 }/* ===========================================
+   HERO
+   =========================================== */
+.hero {
+  position: relative;
+  min-height: 92vh;
+  display: flex;
+  align-items: center;
+  padding: 140px 0 80px;
+  overflow: hidden;
+  background: #0a0d12;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-photo {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.25) brightness(0.55) contrast(1.05);
+  transform: scale(1.01);
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(10,13,18,0.88) 0%, rgba(10,13,18,0.68) 38%, rgba(10,13,18,0.32) 100%),
+    linear-gradient(180deg, rgba(10,13,18,0.35) 0%, rgba(10,13,18,0.15) 35%, rgba(10,13,18,0.75) 100%);
+}
+
+.hero-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: linear-gradient(180deg, rgba(0,0,0,0.6), transparent 85%);
+  -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,0.6), transparent 85%);
+}
+
+.hero-glow {
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  border-radius: 50%;
+  filter: blur(40px);
+  opacity: 0.55;
+  pointer-events: none;
+}
+.hero-glow-left {
+  left: -120px;
+  bottom: 5%;
+  background: radial-gradient(circle, rgba(91,157,255,0.18) 0%, transparent 70%);
+}
+.hero-glow-right {
+  right: 8%;
+  top: 10%;
+  background: radial-gradient(circle, rgba(214,168,90,0.14) 0%, transparent 70%);
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.hero-eyebrow {
+  margin-bottom: 22px;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  line-height: 0.95;
+  margin: 0 0 26px;
+  max-width: 980px;
+}
+
+.hero-title-top {
+  display: block;
+  font-size: clamp(16px, 2.2vw, 28px);
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  color: #d5dde8;
+  margin-bottom: 14px;
+}
+
+.hero-title-main {
+  display: block;
+  font-size: clamp(52px, 9.5vw, 118px);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.hero-lead {
+  font-size: 18px;
+  line-height: 1.85;
+  color: #c9d5e3;
+  max-width: 700px;
+  margin-bottom: 34px;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 44px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 28px;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+  transition: all var(--transition);
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #111418;
+  border-color: var(--accent);
+}
+.btn-primary:hover {
+  background: #e2b86d;
+  border-color: #e2b86d;
+  transform: translateY(-2px);
+}
+
+.btn-ghost {
+  background: rgba(255,255,255,0.03);
+  color: var(--ink);
+  border-color: rgba(255,255,255,0.28);
+}
+.btn-ghost:hover {
+  border-color: rgba(255,255,255,0.6);
+  background: rgba(255,255,255,0.07);
+}
+
+.hero-stats {
+  display: flex;
+  align-items: flex-start;
+  gap: 36px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  min-width: 90px;
+}
+
+.stat-value {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #aab7c8;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 48px;
+  background: rgba(255,255,255,0.14);
+  align-self: center;
+  flex-shrink: 0;
+}
+
+.scroll-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 26px;
+  transform: translateX(-50%);
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: #b7c4d4;
+  z-index: 2;
+  transition: color var(--transition);
+}
+.scroll-hint:hover { color: var(--accent); }
+.scroll-hint-line {
+  width: 1px;
+  height: 36px;
+  background: linear-gradient(to bottom, var(--accent), transparent);
+}
+.scroll-hint-text {
+  font-family: var(--font-display);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+/* ===========================================
    SECTION SHARED
    =========================================== */
 .section {
@@ -642,7 +867,7 @@ ul {
   border-bottom: 1px solid var(--line);
 }
 
-.missile-card-media img {
+.missile-card-media > img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -651,7 +876,7 @@ ul {
   display: block;
 }
 
-.missile-card:hover .missile-card-media img {
+.missile-card:hover .missile-card-media > img {
   transform: scale(1.03);
   filter: saturate(0.88) brightness(0.92) contrast(1.05);
 }
@@ -661,6 +886,51 @@ ul {
   inset: 0;
   background: linear-gradient(180deg, rgba(10,13,18,0.02) 0%, rgba(10,13,18,0.08) 45%, rgba(10,13,18,0.45) 100%);
   pointer-events: none;
+}
+
+.missile-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 10px;
+  font-family: var(--font-display);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #fff;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.missile-badge img {
+  width: 22px;
+  height: 14px;
+  object-fit: cover;
+  display: block;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+  filter: none;
+  transform: none;
+}
+
+.missile-card:hover .missile-badge img {
+  transform: none;
+  filter: none;
+}
+
+.missile-badge-usa {
+  background: rgba(91, 157, 255, 0.28);
+  border: 1px solid rgba(91, 157, 255, 0.55);
+}
+
+.missile-badge-russia {
+  background: rgba(224, 106, 90, 0.28);
+  border: 1px solid rgba(224, 106, 90, 0.55);
 }
 
 .missile-card-top {
@@ -786,6 +1056,102 @@ ul {
   color: #c9d3de;
   font-weight: 600;
 }
+
+/* ===========================================
+   GALLERY (Aviation Environments)
+   =========================================== */
+.section-gallery {
+  background: #0b1017;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.gallery-card {
+  margin: 0;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  min-width: 0;
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.gallery-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #1a202a;
+}
+
+.gallery-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: saturate(0.55) brightness(0.78) contrast(1.06);
+  transition: transform 0.55s ease, filter 0.55s ease;
+}
+
+.gallery-card:hover .gallery-media img {
+  transform: scale(1.04);
+  filter: saturate(0.75) brightness(0.9) contrast(1.06);
+}
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10,13,18,0.05) 0%, rgba(10,13,18,0.15) 40%, rgba(10,13,18,0.62) 100%);
+  pointer-events: none;
+}
+
+.gallery-caption {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.gallery-kicker {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.gallery-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #e7edf5;
+}
+
+@media (max-width: 1100px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }}
+
+@media (max-width: 700px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }}
 
 /* ===========================================
    COMPARISON

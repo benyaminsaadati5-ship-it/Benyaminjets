@@ -143,7 +143,7 @@
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (prefersReduced) return;
 
-    const revealTargets = document.querySelectorAll('.jet-card, .missile-card, .compare-mini, .about-aside-card');
+    const revealTargets = document.querySelectorAll('.jet-card, .missile-card, .compare-mini, .about-aside-card, .gallery-card');
 
     revealTargets.forEach(function (el) {
       el.style.opacity = '0';
