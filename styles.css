@@ -633,6 +633,36 @@ ul {
   box-shadow: 0 14px 30px rgba(0, 0, 0, 0.22);
 }
 
+.missile-card-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #1a202a;
+  margin: -24px -22px 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.missile-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.72) brightness(0.84) contrast(1.05);
+  transition: transform 0.5s ease, filter 0.5s ease;
+  display: block;
+}
+
+.missile-card:hover .missile-card-media img {
+  transform: scale(1.03);
+  filter: saturate(0.88) brightness(0.92) contrast(1.05);
+}
+
+.missile-card-media-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10,13,18,0.02) 0%, rgba(10,13,18,0.08) 45%, rgba(10,13,18,0.45) 100%);
+  pointer-events: none;
+}
+
 .missile-card-top {
   display: flex;
   align-items: flex-start;
