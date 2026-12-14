@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore iconic Russian and American fighter jets and the missiles they carry. Compare capabilities, specs, and armament in an interactive showcase.">
+  <title>Air Dominance | Russian & American Fighter Jets</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Top navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#top" aria-label="Air Dominance home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L13.2 8.5L20 9.5L14.5 13.2L16 20L12 16.2L8 20L9.5 13.2L4 9.5L10.8 8.5L12 2Z" fill="currentColor" opacity="0.9"/>
+            <path d="M2 12H7M17 12H22" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">AIR<span class="brand-accent">DOMINANCE</span></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#jets" class="nav-link">Fighter Jets</a>
+        <a href="#missiles" class="nav-link">Missiles</a>
+        <a href="#compare" class="nav-link">Compare</a>
+        <a href="#about" class="nav-link nav-link-pill">About</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main id="top">
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-glow hero-glow-left"></div>
+        <div class="hero-glow hero-glow-right"></div>
+      </div>
+      <div class="container hero-inner">
+        <p class="eyebrow hero-eyebrow">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span>The machines that define air power</span>
+        </p>
+        <h1 class="hero-title">
+          <span class="hero-title-top">RUSSIAN &amp; AMERICAN</span>
+          <span class="hero-title-main">FIGHTER JETS</span>
+        </h1>
+        <p class="hero-lead">
+          A closer look at the frontline fighters of two aerospace superpowers&mdash;and the
+          missiles that give them their reach, precision, and punch.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#jets">
+            <span>Explore the fleet</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#missiles">View missile arsenal</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value" data-count="10">10</span>
+            <span class="stat-label">Fighter aircraft</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-value" data-count="10">10</span>
+            <span class="stat-label">Missile systems</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-value">2</span>
+            <span class="stat-label">Aerospace powers</span>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#jets" aria-label="Scroll to fighter jets">
+        <span class="scroll-hint-line"></span>
+        <span class="scroll-hint-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- Jets section -->
+    <section class="section section-jets" id="jets" aria-labelledby="jets-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-left">
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>The fleet</span></p>
+            <h2 class="section-title" id="jets-heading">Frontline <span class="text-accent">Fighter Jets</span></h2>
+            <p class="section-lead">From stealth air-superiority platforms to versatile multirole workhorses, these aircraft represent the cutting edge of their nations' air combat capability.</p>
+          </div>
+          <div class="section-header-right">
+            <div class="filter-group" role="group" aria-label="Filter jets by country">
+              <button class="filter-btn active" data-filter="all" data-target="jets">All</button>
+              <button class="filter-btn" data-filter="usa" data-target="jets">
+                <span class="flag-dot flag-dot-usa" aria-hidden="true"></span>USA
+              </button>
+              <button class="filter-btn" data-filter="russia" data-target="jets">
+                <span class="flag-dot flag-dot-russia" aria-hidden="true"></span>Russia
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="jets-grid" id="jets-grid">
+          <!-- USA -->
+          <article class="jet-card" data-country="usa" data-jet="f22">
+            <div class="jet-card-media">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/F-22_Raptor_edit1_%28cropped%29.jpg/1280px-F-22_Raptor_edit1_%28cropped%29.jpg" alt="F-22 Raptor flying above clouds" loading="lazy">
+              <div class="jet-card-media-overlay"></div>
+              <span class="jet-badge jet-badge-usa">USA</span>
+              <span class="jet-role">Air Superiority</span>
+            </div>
+            <div class="jet-card-body">
+              <div class="jet-card-top">
+                <p class="jet-maker">Lockheed Martin</p>
+                <h3 class="jet-name">F-22 Raptor</h3>
+              </div>
+              <p class="jet-desc">The world's first operational stealth air-superiority fighter, built to dominate the skies with unmatched situational awareness and kinematics.</p>
+              <div class="jet-specs">
+                <div class="spec"><span class="spec-label">Top speed</span><span class="spec-value">Mach 2.25</span></div>
+                <div class="spec"><span class="spec-label">Range</span><span class="spec-value">2,960 km</span></div>
+                <div class="spec"><span class="spec-label">First flight</span><span class="spec-value">1997</span></div>
+              </div>
+              <div class="jet-armament">
+                <span class="armament-label">Key armament</span>
+                <div class="armament-tags">
+                  <span class="tag">AIM-120 AMRAAM</span>
+                  <span class="tag">AIM-9X</span>
+                  <span class="tag">M61A2 Cannon</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="jet-card" data-country="usa" data-jet="f35">
+            <div class="jet-card-media">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/1280px-F-35A_flight_%28cropped%29.jpg" alt="F-35A Lightning II in flight" loading="lazy">
+              <div class="jet-card-media-overlay"></div>
+              <span class="jet-badge jet-badge-usa">USA</span>
+              <span class="jet-role">Multirole Stealth</span>
+            </div>
+            <div class="jet-card-body">
+              <div class="jet-card-top">
+                <p class="jet-maker">Lockheed Martin</p>
+                <h3 class="jet-name">F-35 Lightning II</h3>
+              </div>
+              <p class="jet-desc">A family of fifth-generation stealth fighters designed to fuse sensor data into a single picture, giving pilots unparalleled battlefield awareness.</p>
+              <div class="jet-specs">
+                <div class="spec"><span class="spec-label">Top speed</span><span class="spec-value">Mach 1.6</span></div>
+                <div class="spec"><span class="spec-label">Range</span><span class="spec-value">2,200 km</span></div>
+                <div class="spec"><span class="spec-label">First flight</span><span class="spec-value">2006</span></div>
+              </div>
+              <div class="jet-armament">
+                <span class="armament-label">Key armament</span>
+                <div class="armament-tags">
+                  <span class="tag">AIM-120 AMRAAM</span>
+                  <span class="tag">AIM-9X</span>
+                  <span class="tag">AGM-88G</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="jet-card" data-country="usa" data-jet="f15ex">
+            <div class="jet-card-media">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/F-15EX_Eagle_II.jpg/1280px-F-15EX_Eagle_II.jpg" alt="F-15EX Eagle II on the runway" loading="lazy">
+              <div class="jet-card-media-overlay"></div>
+              <span class="jet-badge jet-badge-usa">USA</span>
+              <span class="jet-role">Air Superiority / Strike</span>
+            </div>
+            <div class="jet-card-body">
+              <div class="jet-card-top">
+                <p class="jet-maker">Boeing</p>
+                <h3 class="jet-name">F-15EX Eagle II</h3>
+              </div>
+              <p class="jet-desc">The latest evolution of the legendary Eagle, boasting a massive weapons payload, modern avionics, and the ability to carry hypersonic-scale loads.</p>
+              <div class="jet-specs">
+                <div class="spec"><span class="spec-label">Top speed</span><span class="spec-value">Mach 2.5</span></div>
+                <div class="spec"><span class="spec-label">Range</span><span class="spec-value">3,900 km</span></div>
+                <div class="spec"><span class="spec-label">First flight</span><span class="spec-value">2021</span></div>
+              </div>
+              <div class="jet-armament">
+                <span class="armament-label">Key armament</span>
+                <div class="armament-tags">
+                  <span class="tag">AIM-120 AMRAAM</span>
+                  <span class="tag">AIM-9X</span>
+                  <span class="tag">AGM-158 JASSM</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="jet-card" data-country="usa" data-jet="fa18">
+            <div class="jet-card-media">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/FA-18F_Super_Hornet_of_VFA-102_in_flight_2013.JPG/1280px-FA-18F_Super_Hornet_of_VFA-102_in_flight_2013.JPG" alt="F/A-18F Super Hornet in flight" loading="lazy">
+              <div class="jet-card-media-overlay"></div>
+              <span class="jet-badge jet-badge-usa">USA</span>
+              <span class="jet-role">Carrier Multirole</span>
+            </div>
+            <div class="jet-card-body">
+              <div class="jet-card-top">
+                <p class="jet-maker">Boeing</p>
+                <h3 class="jet-name">F/A-18E/F Super Hornet</h3>
+              </div>
+              <p class="jet-desc">The U.S. Navy's backbone carrier fighter, combining reliable multirole performance with a mature ecosystem of sensors and weapons.</p>
+              <div class="jet-specs">
+                <div class="spec"><span class="spec-label">Top speed</span><span class="spec-value">Mach 1.8</span></div>
+                <div class="spec"><span class="spec-label">Range</span><span class="spec-value">2,346 km</span></div>
+                <div class="spec"><span class="spec-label">First flight</span><span class="spec-value">1995</span></div>
+              </div>
+              <div class="jet-armament">
+                <span class="armament-label">Key armament</span>
+                <div class="armament-tags">
+                  <span class="tag">AIM-120 AMRAAM</span>
+                  <span class="tag">AIM-9X</span>
+                  <span class="tag">AGM-88G</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="jet-card" data-country="usa" data-jet="f16">
+            <div class="jet-card-media">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/F-16_June_2008.jpg/1280px-F-16_June_2008.jpg" alt="F-16 Fighting Falcon in flight" loading="lazy">
+              <div class="jet-card-media-overlay"></div>
+              <span class="jet-badge jet-badge-usa">USA</span>
+              <span class="jet-role">Multirole</span>
+            </div>
+            <div class="jet-card-body">
+              <div class="jet-card-top">
+                <p class="jet-maker">Lockheed Martin / General Dynamics</p>
+                <h3 class="jet-name">F-16 Fighting Falcon</h3>
+              </div>
+              <p class="jet-desc">One of the most prolific fighters ever built, prized for its agility, affordability, and continuous upgrades that keep it combat-relevant.</p>
+              <div class="jet-specs">
+                <div class="spec"><span class="spec-label">Top speed</span><span class="spec-value">Mach 2.0</span></div>
+                <div class="spec"><span class="spec-label">Range</span><span class="spec-value">4,220 km*</span></div>
+                <div class="spec"><span class="spec-label">First flight</span><span class="spec-value">1974</span></div>
+              </div>
+              <div class="jet-armament">
+                <span class="armament-label">Key armament</span>
+                <div class="armament-tags">
+                  <span class="tag">AIM-120 AMRAAM</span>
+                  <span class="tag">AIM-9X</span>
+                  <span class="tag">AGM-158 JASSM</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Russia -->
+          <article class="jet-card" data-country="russia" data-jet="su57">
+            <div class="jet-card-media">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Sukhoi_Design_Bureau%2C_054%2C_Sukhoi_T-50_%28Su-57_prototype%29_%2849581380397%29.jpg/1280px-Sukhoi_Design_Bureau%2C_054%2C_Sukhoi_T-50_%28Su-57_prototype%29_%2849581380397%29.jpg" alt="Sukhoi Su-57 fighter jet in flight" loading="lazy">
+              <div class="jet-card-media-overlay"></div>
+              <span class="jet-badge jet-badge-russia">Russia</span>
+              <span class="jet-role">Stealth Multirole</span>
+            </div>
+            <div class="jet-card-body">
+              <div class="jet-card-top">
+                <p class="jet-maker">Sukhoi</p>
+                <h3 class="jet-name">Su-57 Felon</h3>
+              </div>
+              <p class="jet-desc">Russia's first fifth-generation fighter, combining stealth shaping, supermaneuverability, and internal weapons bays for modern air combat.</p>
+              <div class="jet-specs">
+                <div class="spec"><span class="spec-label">Top speed</span><span class="spec-value">Mach 2.0</span></div>
+                <div class="spec"><span class="spec-label">Range</span><span class="spec-value">3,500 km</span></div>
+                <div class="spec"><span class="spec-label">First flight</span><span class="spec-value">2010</span></div>
+              </div>
+              <div class="jet-armament">
+                <span class="armament-label">Key armament</span>
+                <div class="armament-tags">
+                  <span class="tag">R-77M</span>
+                  <span class="tag">R-74M2</span>
+                  <span class="tag">Kh-59MK2</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="jet-card" data-country="russia" data-jet="su35">
+            <div class="jet-card-media">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/MAKS_Airshow_2015_%2820601567804%29.jpg/1280px-MAKS_Airshow_2015_%2820601567804%29.jpg" alt="Su-35S fighter jet performing at an airshow" loading="lazy">
+              <div class="jet-card-media-overlay"></div>
+              <span class="jet-badge jet-badge-russia">Russia</span>
+              <span class="jet-role">Air Superiority</span>
+            </div>
+            <div class="jet-card-body">
+              <div class="jet-card-top">
+                <p class="jet-maker">Sukhoi</p>
+                <h3 class="jet-name">Su-35S Flanker-E</h3>
+              </div>
+              <p class="jet-desc">A deeply upgraded 4++ generation Flanker, famous for thrust-vectoring agility and a powerful radar that can track multiple targets at long range.</p>
+              <div class="jet-specs">
+                <div class="spec"><span class="spec-label">Top speed</span><span class="spec-value">Mach 2.25</span></div>
+                <div class="spec"><span class="spec-label">Range</span><span class="spec-value">3,600 km</span></div>
+                <div class="spec"><span class="spec-label">First flight</span><span class="spec-value">2008</span></div>
+              </div>
+              <div class="jet-armament">
+                <span class="armament-label">Key armament</span>
+                <div class="armament-tags">
+                  <span class="tag">R-77-1</span>
+                  <span class="tag">R-73</span>
+                  <span class="tag">Kh-31</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="jet-card" data-country="russia" data-jet="su30">
+            <div class="jet-card-media">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Sukhoi_Su-30SM_in_flight_2014.jpg/1280px-Sukhoi_Su-30SM_in_flight_2014.jpg" alt="Su-30SM fighter jet in flight" loading="lazy">
+              <div class="jet-card-media-overlay"></div>
+              <span class="jet-badge jet-badge-russia">Russia</span>
+              <span class="jet-role">Multirole</span>
+            </div>
+            <div class="jet-card-body">
+              <div class="jet-card-top">
+                <p class="jet-maker">Sukhoi / Irkut</p>
+                <h3 class="jet-name">Su-30SM Flanker-H</h3>
+              </div>
+              <p class="jet-desc">A twin-seat multirole Flanker variant used widely by Russian forces, balancing air-to-air reach with credible ground-attack capability.</p>
+              <div class="jet-specs">
+                <div class="spec"><span class="spec-label">Top speed</span><span class="spec-value">Mach 2.0</span></div>
+                <div class="spec"><span class="spec-label">Range</span><span class="spec-value">3,000 km</span></div>
+                <div class="spec"><span class="spec-label">First flight</span><span class="spec-value">2012 (SM)</span></div>
+              </div>
+              <div class="jet-armament">
+                <span class="armament-label">Key armament</span>
+                <div class="armament-tags">
+                  <span class="tag">R-77-1</span>
+                  <span class="tag">R-73</span>
+                  <span class="tag">Kh-31</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="jet-card" data-country="russia" data-jet="mig35">
+            <div class="jet-card-media">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Mikoyan-Gurevich_MiG-35_MAKS%272007_Pichugin.jpg/1280px-Mikoyan-Gurevich_MiG-35_MAKS%272007_Pichugin.jpg" alt="MiG-35 fighter jet at MAKS airshow" loading="lazy">
+              <div class="jet-card-media-overlay"></div>
+              <span class="jet-badge jet-badge-russia">Russia</span>
+              <span class="jet-role">Multirole</span>
+            </div>
+            <div class="jet-card-body">
+              <div class="jet-card-top">
+                <p class="jet-maker">Mikoyan</p>
+                <h3 class="jet-name">MiG-35 Fulcrum-F</h3>
+              </div>
+              <p class="jet-desc">The latest Fulcrum derivative, offering modern avionics, an AESA radar option, and flexible air-to-air and strike loadouts in a lighter package.</p>
+              <div class="jet-specs">
+                <div class="spec"><span class="spec-label">Top speed</span><span class="spec-value">Mach 2.25</span></div>
+                <div class="spec"><span class="spec-label">Range</span><span class="spec-value">2,000 km</span></div>
+                <div class="spec"><span class="spec-label">First flight</span><span class="spec-value">2016</span></div>
+              </div>
+              <div class="jet-armament">
+                <span class="armament-label">Key armament</span>
+                <div class="armament-tags">
+                  <span class="tag">R-77</span>
+                  <span class="tag">R-73</span>
+                  <span class="tag">Kh-35</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="jet-card" data-country="russia" data-jet="su34">
+            <div class="jet-card-media">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/MAKS2015part1-10_%28cropped%29.jpg/1280px-MAKS2015part1-10_%28cropped%29.jpg" alt="Su-34 strike fighter in flight" loading="lazy">
+              <div class="jet-card-media-overlay"></div>
+              <span class="jet-badge jet-badge-russia">Russia</span>
+              <span class="jet-role">Strike Fighter</span>
+            </div>
+            <div class="jet-card-body">
+              <div class="jet-card-top">
+                <p class="jet-maker">Sukhoi</p>
+                <h3 class="jet-name">Su-34 Fullback</h3>
+              </div>
+              <p class="jet-desc">A rugged twin-seat strike fighter built for deep interdiction, carrying a heavy payload of precision-guided munitions over long distances.</p>
+              <div class="jet-specs">
+                <div class="spec"><span class="spec-label">Top speed</span><span class="spec-value">Mach 1.8</span></div>
+                <div class="spec"><span class="spec-label">Range</span><span class="spec-value">4,000 km</span></div>
+                <div class="spec"><span class="spec-label">First flight</span><span class="spec-value">1990</span></div>
+              </div>
+              <div class="jet-armament">
+                <span class="armament-label">Key armament</span>
+                <div class="armament-tags">
+                  <span class="tag">R-77-1</span>
+                  <span class="tag">R-73</span>
+                  <span class="tag">Kh-59MK2</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="data-note">* Ferry range with external fuel. Specifications are representative public figures and may vary by variant and configuration.</p>
+      </div>
+    </section>    <!-- Missiles section -->
+    <section class="section section-missiles" id="missiles" aria-labelledby="missiles-heading">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <p class="eyebrow eyebrow-center"><span class="eyebrow-line" aria-hidden="true"></span><span>The arsenal</span><span class="eyebrow-line" aria-hidden="true"></span></p>
+          <h2 class="section-title" id="missiles-heading">Missiles That <span class="text-accent">Define Reach</span></h2>
+          <p class="section-lead">A fighter is only as capable as its weapons. Explore the air-to-air and air-to-surface missiles that give these jets their striking power.</p>
+          <div class="filter-group filter-group-center" role="group" aria-label="Filter missiles">
+            <button class="filter-btn active" data-filter="all" data-target="missiles">All</button>
+            <button class="filter-btn" data-filter="usa" data-target="missiles"><span class="flag-dot flag-dot-usa" aria-hidden="true"></span>USA</button>
+            <button class="filter-btn" data-filter="russia" data-target="missiles"><span class="flag-dot flag-dot-russia" aria-hidden="true"></span>Russia</button>
+            <button class="filter-btn" data-filter="air-to-air" data-target="missiles">Air-to-Air</button>
+            <button class="filter-btn" data-filter="air-to-surface" data-target="missiles">Air-to-Surface</button>
+          </div>
+        </div>
+
+        <div class="missile-grid" id="missile-grid">
+          <!-- US Missiles -->
+          <article class="missile-card" data-country="usa" data-type="air-to-air">
+            <div class="missile-card-top">
+              <div class="missile-icon missile-icon-usa" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v4M12 18v4M7 7l-3-3M17 7l3-3M7 17l-3 3M17 17l3 3" stroke-linecap="round"/><path d="M12 6l2.5 4 .5 6-3 4-3-4 .5-6L12 6z" fill="currentColor" fill-opacity="0.15"/></svg>
+              </div>
+              <div class="missile-meta">
+                <span class="missile-origin missile-origin-usa">USA</span>
+                <span class="missile-type">Air-to-Air &bull; BVR</span>
+              </div>
+            </div>
+            <h3 class="missile-name">AIM-120 AMRAAM</h3>
+            <p class="missile-desc">The standard beyond-visual-range missile of the U.S. and its allies, featuring active radar homing and "fire-and-forget" capability.</p>
+            <div class="missile-stats">
+              <div class="mstat"><span class="mstat-label">Range</span><span class="mstat-value">~160 km</span></div>
+              <div class="mstat"><span class="mstat-label">Speed</span><span class="mstat-value">Mach 4</span></div>
+              <div class="mstat"><span class="mstat-label">Guidance</span><span class="mstat-value">Active Radar</span></div>
+            </div>
+            <p class="missile-carriers"><span class="carriers-label">Carried by:</span> F-22, F-35, F-15EX, F/A-18, F-16</p>
+          </article>
+
+          <article class="missile-card" data-country="usa" data-type="air-to-air">
+            <div class="missile-card-top">
+              <div class="missile-icon missile-icon-usa" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v4M12 18v4M7 7l-3-3M17 7l3-3M7 17l-3 3M17 17l3 3" stroke-linecap="round"/><path d="M12 6l2.5 4 .5 6-3 4-3-4 .5-6L12 6z" fill="currentColor" fill-opacity="0.15"/></svg>
+              </div>
+              <div class="missile-meta">
+                <span class="missile-origin missile-origin-usa">USA</span>
+                <span class="missile-type">Air-to-Air &bull; Short Range</span>
+              </div>
+            </div>
+            <h3 class="missile-name">AIM-9X Sidewinder</h3>
+            <p class="missile-desc">A highly agile infrared-guided dogfight missile with high off-boresight targeting, paired with helmet-mounted cueing systems.</p>
+            <div class="missile-stats">
+              <div class="mstat"><span class="mstat-label">Range</span><span class="mstat-value">~35 km</span></div>
+              <div class="mstat"><span class="mstat-label">Speed</span><span class="mstat-value">Mach 2.5+</span></div>
+              <div class="mstat"><span class="mstat-label">Guidance</span><span class="mstat-value">Imaging IR</span></div>
+            </div>
+            <p class="missile-carriers"><span class="carriers-label">Carried by:</span> F-22, F-35, F-15EX, F/A-18, F-16</p>
+          </article>
+
+          <article class="missile-card" data-country="usa" data-type="air-to-air">
+            <div class="missile-card-top">
+              <div class="missile-icon missile-icon-usa" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v4M12 18v4M7 7l-3-3M17 7l3-3M7 17l-3 3M17 17l3 3" stroke-linecap="round"/><path d="M12 6l2.5 4 .5 6-3 4-3-4 .5-6L12 6z" fill="currentColor" fill-opacity="0.15"/></svg>
+              </div>
+              <div class="missile-meta">
+                <span class="missile-origin missile-origin-usa">USA</span>
+                <span class="missile-type">Air-to-Air &bull; Very Long Range</span>
+              </div>
+            </div>
+            <h3 class="missile-name">AIM-260 JATM</h3>
+            <p class="missile-desc">The next-generation long-range air-to-air missile being developed to out-range advanced threats and succeed the AMRAAM in the air-dominance role.</p>
+            <div class="missile-stats">
+              <div class="mstat"><span class="mstat-label">Range</span><span class="mstat-value">200+ km*</span></div>
+              <div class="mstat"><span class="mstat-label">Speed</span><span class="mstat-value">Mach 5*</span></div>
+              <div class="mstat"><span class="mstat-label">Guidance</span><span class="mstat-value">Adv. Radar</span></div>
+            </div>
+            <p class="missile-carriers"><span class="carriers-label">Planned for:</span> F-22, F/A-18, F-15EX</p>
+          </article>
+
+          <article class="missile-card" data-country="usa" data-type="air-to-surface">
+            <div class="missile-card-top">
+              <div class="missile-icon missile-icon-usa" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h4M16 12h4M7 7l3 3M14 14l3 3M7 17l3-3M14 10l3-3" stroke-linecap="round"/><circle cx="12" cy="12" r="3" fill="currentColor" fill-opacity="0.15"/></svg>
+              </div>
+              <div class="missile-meta">
+                <span class="missile-origin missile-origin-usa">USA</span>
+                <span class="missile-type">Air-to-Surface &bull; Cruise</span>
+              </div>
+            </div>
+            <h3 class="missile-name">AGM-158 JASSM</h3>
+            <p class="missile-desc">A stealthy, long-range cruise missile designed to strike high-value, well-defended targets from outside enemy air defenses.</p>
+            <div class="missile-stats">
+              <div class="mstat"><span class="mstat-label">Range</span><span class="mstat-value">370+ km</span></div>
+              <div class="mstat"><span class="mstat-label">Speed</span><span class="mstat-value">Subsonic</span></div>
+              <div class="mstat"><span class="mstat-label">Guidance</span><span class="mstat-value">GPS / IIR</span></div>
+            </div>
+            <p class="missile-carriers"><span class="carriers-label">Carried by:</span> F-15EX, F-16, F-35 (JASSM-ER)</p>
+          </article>
+
+          <article class="missile-card" data-country="usa" data-type="air-to-surface">
+            <div class="missile-card-top">
+              <div class="missile-icon missile-icon-usa" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h4M16 12h4M7 7l3 3M14 14l3 3M7 17l3-3M14 10l3-3" stroke-linecap="round"/><circle cx="12" cy="12" r="3" fill="currentColor" fill-opacity="0.15"/></svg>
+              </div>
+              <div class="missile-meta">
+                <span class="missile-origin missile-origin-usa">USA</span>
+                <span class="missile-type">Air-to-Surface &bull; Anti-Radiation</span>
+              </div>
+            </div>
+            <h3 class="missile-name">AGM-88G AARGM-ER</h3>
+            <p class="missile-desc">An advanced anti-radiation missile that hunts and destroys enemy radar systems, enabling suppression of enemy air defenses (SEAD).</p>
+            <div class="missile-stats">
+              <div class="mstat"><span class="mstat-label">Range</span><span class="mstat-value">~300 km*</span></div>
+              <div class="mstat"><span class="mstat-label">Speed</span><span class="mstat-value">Mach 2+</span></div>
+              <div class="mstat"><span class="mstat-label">Guidance</span><span class="mstat-value">Passive RF / GPS</span></div>
+            </div>
+            <p class="missile-carriers"><span class="carriers-label">Carried by:</span> F-35, F/A-18, F-16</p>
+          </article>
+
+          <!-- Russian Missiles -->
+          <article class="missile-card" data-country="russia" data-type="air-to-air">
+            <div class="missile-card-top">
+              <div class="missile-icon missile-icon-russia" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v4M12 18v4M7 7l-3-3M17 7l3-3M7 17l-3 3M17 17l3 3" stroke-linecap="round"/><path d="M12 6l2.5 4 .5 6-3 4-3-4 .5-6L12 6z" fill="currentColor" fill-opacity="0.15"/></svg>
+              </div>
+              <div class="missile-meta">
+                <span class="missile-origin missile-origin-russia">Russia</span>
+                <span class="missile-type">Air-to-Air &bull; BVR</span>
+              </div>
+            </div>
+            <h3 class="missile-name">R-77-1 (AA-12 Adder)</h3>
+            <p class="missile-desc">Russia's primary medium-range active-radar missile, widely fielded on Flanker-family fighters for beyond-visual-range engagements.</p>
+            <div class="missile-stats">
+              <div class="mstat"><span class="mstat-label">Range</span><span class="mstat-value">~110 km</span></div>
+              <div class="mstat"><span class="mstat-label">Speed</span><span class="mstat-value">Mach 4</span></div>
+              <div class="mstat"><span class="mstat-label">Guidance</span><span class="mstat-value">Active Radar</span></div>
+            </div>
+            <p class="missile-carriers"><span class="carriers-label">Carried by:</span> Su-35S, Su-30SM, Su-34, MiG-35</p>
+          </article>
+
+          <article class="missile-card" data-country="russia" data-type="air-to-air">
+            <div class="missile-card-top">
+              <div class="missile-icon missile-icon-russia" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v4M12 18v4M7 7l-3-3M17 7l3-3M7 17l-3 3M17 17l3 3" stroke-linecap="round"/><path d="M12 6l2.5 4 .5 6-3 4-3-4 .5-6L12 6z" fill="currentColor" fill-opacity="0.15"/></svg>
+              </div>
+              <div class="missile-meta">
+                <span class="missile-origin missile-origin-russia">Russia</span>
+                <span class="missile-type">Air-to-Air &bull; Long Range</span>
+              </div>
+            </div>
+            <h3 class="missile-name">R-77M</h3>
+            <p class="missile-desc">An advanced evolution of the R-77 with AESA seeker and conventional fins, designed for the Su-57's internal bays and long-range kills.</p>
+            <div class="missile-stats">
+              <div class="mstat"><span class="mstat-label">Range</span><span class="mstat-value">~190 km*</span></div>
+              <div class="mstat"><span class="mstat-label">Speed</span><span class="mstat-value">Mach 4+</span></div>
+              <div class="mstat"><span class="mstat-label">Guidance</span><span class="mstat-value">AESA Radar</span></div>
+            </div>
+            <p class="missile-carriers"><span class="carriers-label">Carried by:</span> Su-57, Su-35S (planned)</p>
+          </article>
+
+          <article class="missile-card" data-country="russia" data-type="air-to-air">
+            <div class="missile-card-top">
+              <div class="missile-icon missile-icon-russia" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v4M12 18v4M7 7l-3-3M17 7l3-3M7 17l-3 3M17 17l3 3" stroke-linecap="round"/><path d="M12 6l2.5 4 .5 6-3 4-3-4 .5-6L12 6z" fill="currentColor" fill-opacity="0.15"/></svg>
+              </div>
+              <div class="missile-meta">
+                <span class="missile-origin missile-origin-russia">Russia</span>
+                <span class="missile-type">Air-to-Air &bull; Short Range</span>
+              </div>
+            </div>
+            <h3 class="missile-name">R-74M2 (AA-11 Archer)</h3>
+            <p class="missile-desc">A modernized short-range infrared missile with high maneuverability and off-boresight capability for close-in dogfighting.</p>
+            <div class="missile-stats">
+              <div class="mstat"><span class="mstat-label">Range</span><span class="mstat-value">~40 km</span></div>
+              <div class="mstat"><span class="mstat-label">Speed</span><span class="mstat-value">Mach 2.5+</span></div>
+              <div class="mstat"><span class="mstat-label">Guidance</span><span class="mstat-value">Imaging IR</span></div>
+            </div>
+            <p class="missile-carriers"><span class="carriers-label">Carried by:</span> Su-57, Su-35S, Su-30SM, MiG-35</p>
+          </article>
+
+          <article class="missile-card" data-country="russia" data-type="air-to-surface">
+            <div class="missile-card-top">
+              <div class="missile-icon missile-icon-russia" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h4M16 12h4M7 7l3 3M14 14l3 3M7 17l3-3M14 10l3-3" stroke-linecap="round"/><circle cx="12" cy="12" r="3" fill="currentColor" fill-opacity="0.15"/></svg>
+              </div>
+              <div class="missile-meta">
+                <span class="missile-origin missile-origin-russia">Russia</span>
+                <span class="missile-type">Air-to-Surface &bull; Cruise</span>
+              </div>
+            </div>
+            <h3 class="missile-name">Kh-59MK2</h3>
+            <p class="missile-desc">A low-observable standoff cruise missile designed to engage fixed land and naval targets with precision at long distance.</p>
+            <div class="missile-stats">
+              <div class="mstat"><span class="mstat-label">Range</span><span class="mstat-value">~290 km</span></div>
+              <div class="mstat"><span class="mstat-label">Speed</span><span class="mstat-value">Subsonic</span></div>
+              <div class="mstat"><span class="mstat-label">Guidance</span><span class="mstat-value">INS / EO</span></div>
+            </div>
+            <p class="missile-carriers"><span class="carriers-label">Carried by:</span> Su-57, Su-35S, Su-34, Su-30SM</p>
+          </article>
+
+          <article class="missile-card" data-country="russia" data-type="air-to-surface">
+            <div class="missile-card-top">
+              <div class="missile-icon missile-icon-russia" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h4M16 12h4M7 7l3 3M14 14l3 3M7 17l3-3M14 10l3-3" stroke-linecap="round"/><circle cx="12" cy="12" r="3" fill="currentColor" fill-opacity="0.15"/></svg>
+              </div>
+              <div class="missile-meta">
+                <span class="missile-origin missile-origin-russia">Russia</span>
+                <span class="missile-type">Air-to-Surface &bull; Anti-Ship / Anti-Radiation</span>
+              </div>
+            </div>
+            <h3 class="missile-name">Kh-31 (AS-17 Krypton)</h3>
+            <p class="missile-desc">A high-speed tactical missile family with anti-ship and anti-radiation variants, valued for its speed and ability to suppress defenses.</p>
+            <div class="missile-stats">
+              <div class="mstat"><span class="mstat-label">Range</span><span class="mstat-value">~250 km</span></div>
+              <div class="mstat"><span class="mstat-label">Speed</span><span class="mstat-value">Mach 3.5</span></div>
+              <div class="mstat"><span class="mstat-label">Guidance</span><span class="mstat-value">Radar / Passive RF</span></div>
+            </div>
+            <p class="missile-carriers"><span class="carriers-label">Carried by:</span> Su-35S, Su-30SM, Su-34, MiG-35</p>
+          </article>
+        </div>
+        <p class="data-note">* Approximate/publicly estimated figures. Some systems are in development or have classified performance characteristics.</p>
+      </div>
+    </section>
+    <!-- Comparison section -->
+    <section class="section section-compare" id="compare" aria-labelledby="compare-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-left">
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Head to head</span></p>
+            <h2 class="section-title" id="compare-heading">Quick <span class="text-accent">Comparison</span></h2>
+            <p class="section-lead">A side-by-side look at representative flagship fighters from each nation. Numbers are approximate and vary by variant and loadout.</p>
+          </div>
+        </div>
+
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th class="compare-feature">Capability</th>
+                <th class="compare-col compare-col-usa">
+                  <span class="compare-flag">USA</span>
+                  <span class="compare-jet-name">F-22 Raptor</span>
+                </th>
+                <th class="compare-col compare-col-russia">
+                  <span class="compare-flag compare-flag-russia">Russia</span>
+                  <span class="compare-jet-name">Su-57 Felon</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="compare-feature">Role</td>
+                <td>Stealth air superiority</td>
+                <td>Stealth multirole</td>
+              </tr>
+              <tr>
+                <td class="compare-feature">Top speed</td>
+                <td>Mach 2.25</td>
+                <td>Mach 2.0</td>
+              </tr>
+              <tr>
+                <td class="compare-feature">Combat radius</td>
+                <td>~850 km</td>
+                <td>~1,500 km (est.)</td>
+              </tr>
+              <tr>
+                <td class="compare-feature">Service ceiling</td>
+                <td>20,000 m</td>
+                <td>20,000 m</td>
+              </tr>
+              <tr>
+                <td class="compare-feature">Signature feature</td>
+                <td>All-aspect stealth &amp; sensor fusion</td>
+                <td>3D thrust vectoring &amp; supermaneuverability</td>
+              </tr>
+              <tr>
+                <td class="compare-feature">Primary BVR missile</td>
+                <td>AIM-120 AMRAAM</td>
+                <td>R-77M</td>
+              </tr>
+              <tr>
+                <td class="compare-feature">Short-range missile</td>
+                <td>AIM-9X Sidewinder</td>
+                <td>R-74M2</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="compare-cards">
+          <div class="compare-mini">
+            <div class="compare-mini-header">
+              <span class="compare-mini-flag usa">USA</span>
+              <span class="compare-mini-title">Doctrine highlight</span>
+            </div>
+            <p class="compare-mini-text">American fighters emphasize stealth, networked sensor fusion, and beyond-visual-range engagement, aiming to detect and engage first while remaining hard to track.</p>
+          </div>
+          <div class="compare-mini">
+            <div class="compare-mini-header">
+              <span class="compare-mini-flag russia">Russia</span>
+              <span class="compare-mini-title">Doctrine highlight</span>
+            </div>
+            <p class="compare-mini-text">Russian designs often prioritize kinematic performance, supermaneuverability, and long-range missile diversity, built to operate across vast distances and varied basing conditions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / note -->
+    <section class="section section-about" id="about" aria-labelledby="about-heading">
+      <div class="container about-layout">
+        <div class="about-main">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>About this page</span></p>
+          <h2 class="section-title" id="about-heading">Built for <span class="text-accent">Curiosity</span></h2>
+          <p class="about-text">This showcase is an educational overview of well-known Russian and American fighter aircraft and the missiles they commonly carry. It is meant to highlight the engineering, roles, and capabilities that shape modern air power.</p>
+          <p class="about-text">Specifications such as speed, range, and missile performance are approximate public figures. Real-world performance depends on variant, payload, altitude, mission profile, and many other factors.</p>
+          <div class="about-badges">
+            <div class="about-badge">
+              <span class="about-badge-icon" aria-hidden="true">&#9992;</span>
+              <span class="about-badge-text">10 featured aircraft</span>
+            </div>
+            <div class="about-badge">
+              <span class="about-badge-icon" aria-hidden="true">&#9678;</span>
+              <span class="about-badge-text">10 missile systems</span>
+            </div>
+            <div class="about-badge">
+              <span class="about-badge-icon" aria-hidden="true">&#9878;</span>
+              <span class="about-badge-text">Neutral, informational tone</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-aside">
+          <div class="about-aside-card">
+            <p class="about-aside-label">A note on sources</p>
+            <p class="about-aside-text">Aircraft photos are sourced from Wikimedia Commons. Technical figures reflect commonly published public data and manufacturer summaries.</p>
+            <div class="about-aside-line"></div>
+            <p class="about-aside-label">Disclaimer</p>
+            <p class="about-aside-text">This page is for general informational purposes only and does not promote conflict. It celebrates aerospace engineering and encourages learning.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand brand-footer">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L13.2 8.5L20 9.5L14.5 13.2L16 20L12 16.2L8 20L9.5 13.2L4 9.5L10.8 8.5L12 2Z" fill="currentColor" opacity="0.9"/>
+            </svg>
+          </span>
+          <span class="brand-name">AIR<span class="brand-accent">DOMINANCE</span></span>
+        </div>
+        <p class="footer-tagline">Russian &amp; American fighter jets, explored.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#jets">Fighter Jets</a>
+        <a href="#missiles">Missiles</a>
+        <a href="#compare">Compare</a>
+        <a href="#about">About</a>
+      </div>
+      <div class="footer-meta">
+        <p>&copy; 2026 Air Dominance. Educational showcase.</p>
+        <p class="footer-meta-small">Images via Wikimedia Commons.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M12 5L6 11M12 5L18 11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="app.js"></script>
+</body>
+</html>
