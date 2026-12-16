@@ -1,0 +1,322 @@
+[
+  {
+    "slug": "f22",
+    "country": "usa",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/F-22_Raptor_edit1_%28cropped%29.jpg/1280px-F-22_Raptor_edit1_%28cropped%29.jpg",
+    "image_alt": "F-22 Raptor flying above clouds",
+    "maker": "Lockheed Martin",
+    "name": "F-22 Raptor",
+    "desc": "The world's first operational stealth air-superiority fighter, built to dominate the skies with unmatched situational awareness and kinematics.",
+    "role": "Air Superiority",
+    "speed": "Mach 2.25",
+    "range": "2,960 km",
+    "first_flight": "1997",
+    "armament": [
+      "AIM-120 AMRAAM",
+      "AIM-9X",
+      "M61A2 Cannon"
+    ],
+    "full_name": "Lockheed Martin F-22 Raptor",
+    "generation": "5th generation",
+    "service": "2005",
+    "engine": "2 ? Pratt & Whitney F119-PW-100 afterburning turbofans",
+    "engine_detail": "Each F119 engine provides around 35,000 lbf of thrust with afterburner and enables supercruise (supersonic flight without afterburner). The thrust-vectoring nozzles improve pitch control and maneuverability.",
+    "flight": "The F-22 combines stealth, supercruise, and high agility. Its thrust-vectoring engines and advanced flight controls give it strong performance in both beyond-visual-range and close-in engagements.",
+    "weapons": "Typical loadouts include AIM-120 AMRAAM and AIM-9 Sidewinder missiles carried internally to preserve stealth. It also has an internal M61A2 20 mm cannon and can carry air-to-ground munitions such as JDAMs and SDBs when configured for strike.",
+    "crew": "1",
+    "ceiling": "65,000 ft (approx.)",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/F-22_Raptor_edit1_%28cropped%29.jpg/1280px-F-22_Raptor_edit1_%28cropped%29.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Lockheed%20Martin%20F-22A%20Raptor%20JSOH.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/F-22%20Raptor%20-%20080414-F-3108S-201.jpg?width=1280"
+    ]
+  },
+  {
+    "slug": "f35",
+    "country": "usa",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/1280px-F-35A_flight_%28cropped%29.jpg",
+    "image_alt": "F-35A Lightning II in flight",
+    "maker": "Lockheed Martin",
+    "name": "F-35 Lightning II",
+    "desc": "A family of fifth-generation stealth fighters designed to fuse sensor data into a single picture, giving pilots unparalleled battlefield awareness.",
+    "role": "Multirole Stealth",
+    "speed": "Mach 1.6",
+    "range": "2,200 km",
+    "first_flight": "2006",
+    "armament": [
+      "AIM-120 AMRAAM",
+      "AIM-9X",
+      "AGM-88G"
+    ],
+    "full_name": "Lockheed Martin F-35A Lightning II",
+    "generation": "5th generation",
+    "service": "2015 (F-35A, USAF)",
+    "engine": "1 ? Pratt & Whitney F135-PW-100 afterburning turbofan",
+    "engine_detail": "The F135 is one of the most powerful fighter engines in service, producing roughly 43,000 lbf of thrust with afterburner. It supports the F-35's sensor-heavy, single-engine multirole design.",
+    "flight": "The F-35 is optimized for sensor fusion, survivability, and multirole flexibility rather than pure kinematic performance. Its avionics give the pilot a highly integrated picture of the battlespace.",
+    "weapons": "Common air-to-air load includes AIM-120 AMRAAM and AIM-9X. For strike/SEAD it can carry JDAMs, Paveway bombs, AGM-88G AARGM-ER (variant dependent), and other precision munitions internally or externally.",
+    "crew": "1",
+    "ceiling": "50,000 ft (approx.)",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/1280px-F-35A_flight_%28cropped%29.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/F-35A%20Lightning%20II%20Joint%20Strike%20Fighter%20Powerplant%20on%20display%20at%20Centenary%20of%20Military%20Aviation%202014.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/F-35%20Lightning%20II%20flight%20with%20weapons%20bay%20open%20%28cropped%29.jpg?width=1280"
+    ]
+  },
+  {
+    "slug": "f15ex",
+    "country": "usa",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/F-15EX_Eagle_II.jpg/1280px-F-15EX_Eagle_II.jpg",
+    "image_alt": "F-15EX Eagle II on the runway",
+    "maker": "Boeing",
+    "name": "F-15EX Eagle II",
+    "desc": "The latest evolution of the legendary Eagle, boasting a massive weapons payload, modern avionics, and the ability to carry hypersonic-scale loads.",
+    "role": "Air Superiority / Strike",
+    "speed": "Mach 2.5",
+    "range": "3,900 km",
+    "first_flight": "2021",
+    "armament": [
+      "AIM-120 AMRAAM",
+      "AIM-9X",
+      "AGM-158 JASSM"
+    ],
+    "full_name": "Boeing F-15EX Eagle II",
+    "generation": "4++ generation",
+    "service": "2024 (USAF operational entry)",
+    "engine": "2 ? General Electric F110-GE-129 afterburning turbofans",
+    "engine_detail": "The F110-GE-129 engines provide high thrust and reliable performance, supporting the F-15EX's large payload and high-speed intercept capability.",
+    "flight": "The F-15EX offers exceptional payload capacity, long range, and powerful sensors. While not stealthy, it excels as a weapons truck and air-superiority/strike platform with modern avionics.",
+    "weapons": "Can carry AIM-120 AMRAAM, AIM-9X, AGM-158 JASSM, and a very large mix of air-to-air and air-to-ground munitions across many hardpoints. It retains the internal 20 mm M61 cannon.",
+    "crew": "1?2",
+    "ceiling": "60,000 ft (approx.)",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/F-15EX_Eagle_II.jpg/1280px-F-15EX_Eagle_II.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/F-15EX%20Eagle%20II%20%2851091192282%29.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/F-15EX%20Eagle%20II%20-%20in%20flight.jpg?width=1280"
+    ]
+  },
+  {
+    "slug": "fa18",
+    "country": "usa",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Navy_071203-N-8923M-074_An_F-A-18F_Super_Hornet%2C_from_the_Red_Rippers_of_Strike_Fighter_Squadron_%28VFA%29_11%2C_makes_a_sharp_turn_above_the_flight_deck_aboard_the_Nimitz-class_nuclear-powered_aircraft_carrier_USS_Harry_S._Truman.jpg/1280px-thumbnail.jpg",
+    "image_alt": "F/A-18F Super Hornet in flight",
+    "maker": "Boeing",
+    "name": "F/A-18E/F Super Hornet",
+    "desc": "The U.S. Navy's backbone carrier fighter, combining reliable multirole performance with a mature ecosystem of sensors and weapons.",
+    "role": "Carrier Multirole",
+    "speed": "Mach 1.8",
+    "range": "2,346 km",
+    "first_flight": "1995",
+    "armament": [
+      "AIM-120 AMRAAM",
+      "AIM-9X",
+      "AGM-88G"
+    ],
+    "full_name": "Boeing F/A-18E/F Super Hornet",
+    "generation": "4++ generation",
+    "service": "1999 (US Navy)",
+    "engine": "2 ? General Electric F414-GE-400 afterburning turbofans",
+    "engine_detail": "The F414 engines provide dependable thrust for carrier operations and multirole missions, balancing performance with maintainability.",
+    "flight": "The Super Hornet is a carrier-capable multirole fighter known for handling, survivability, and a mature combat ecosystem. It performs both air defense and strike missions from aircraft carriers.",
+    "weapons": "Typical weapons include AIM-120 AMRAAM, AIM-9X, AGM-88 HARM/AARGM-ER, JDAMs, and other precision-guided munitions. It also carries a 20 mm M61 cannon.",
+    "crew": "1 (E) / 2 (F)",
+    "ceiling": "50,000+ ft (approx.)",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Navy_071203-N-8923M-074_An_F-A-18F_Super_Hornet%2C_from_the_Red_Rippers_of_Strike_Fighter_Squadron_%28VFA%29_11%2C_makes_a_sharp_turn_above_the_flight_deck_aboard_the_Nimitz-class_nuclear-powered_aircraft_carrier_USS_Harry_S._Truman.jpg/1280px-thumbnail.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/FA-18%20Hornet%20VFA-41.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/FA-18%20Super%20Hornet%20VFA-102.jpg?width=1280"
+    ]
+  },
+  {
+    "slug": "f16",
+    "country": "usa",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/F-16_June_2008.jpg/1280px-F-16_June_2008.jpg",
+    "image_alt": "F-16 Fighting Falcon in flight",
+    "maker": "Lockheed Martin / General Dynamics",
+    "name": "F-16 Fighting Falcon",
+    "desc": "One of the most prolific fighters ever built, prized for its agility, affordability, and continuous upgrades that keep it combat-relevant.",
+    "role": "Multirole",
+    "speed": "Mach 2.0",
+    "range": "4,220 km*",
+    "first_flight": "1974",
+    "armament": [
+      "AIM-120 AMRAAM",
+      "AIM-9X",
+      "AGM-158 JASSM"
+    ],
+    "full_name": "Lockheed Martin F-16 Fighting Falcon",
+    "generation": "4th generation (upgraded to 4++)",
+    "service": "1978",
+    "engine": "1 ? Pratt & Whitney F100 or General Electric F110 afterburning turbofan (variant dependent)",
+    "engine_detail": "Depending on the variant, the F-16 uses F100 or F110 engines, giving it excellent thrust-to-weight performance and agility for a lightweight fighter.",
+    "flight": "The F-16 is highly maneuverable and versatile, with relaxed static stability and fly-by-wire controls. Continuous upgrades have kept it relevant for air-to-air and strike roles.",
+    "weapons": "Can carry AIM-120 AMRAAM, AIM-9 Sidewinder, air-to-ground munitions, and precision-guided bombs. It is equipped with an internal 20 mm M61 cannon.",
+    "crew": "1 (C) / 2 (D)",
+    "ceiling": "50,000+ ft (approx.)",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/F-16_June_2008.jpg/1280px-F-16_June_2008.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/F-16%20CJ%20Fighting%20Falcon.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/F-16%20Fighting%20Falcon%20flight.jpg?width=1280"
+    ]
+  },
+  {
+    "slug": "su57",
+    "country": "russia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Sukhoi_Design_Bureau%2C_054%2C_Sukhoi_T-50_%28Su-57_prototype%29_%2849581303977%29.jpg/1280px-Sukhoi_Design_Bureau%2C_054%2C_Sukhoi_T-50_%28Su-57_prototype%29_%2849581303977%29.jpg",
+    "image_alt": "Sukhoi Su-57 fighter jet in flight",
+    "maker": "Sukhoi",
+    "name": "Su-57 Felon",
+    "desc": "Russia's first fifth-generation fighter, combining stealth shaping, supermaneuverability, and internal weapons bays for modern air combat.",
+    "role": "Stealth Multirole",
+    "speed": "Mach 2.0",
+    "range": "3,500 km",
+    "first_flight": "2010",
+    "armament": [
+      "R-77M",
+      "R-74M2",
+      "Kh-59MK2"
+    ],
+    "full_name": "Sukhoi Su-57 Felon",
+    "generation": "5th generation",
+    "service": "2020 (limited service)",
+    "engine": "2 ? Saturn AL-41F1 afterburning turbofans (early production)",
+    "engine_detail": "Early Su-57 aircraft use AL-41F1 engines with thrust vectoring. Future variants are expected to use the newer Izdeliye 30 engine for improved performance and efficiency.",
+    "flight": "The Su-57 emphasizes supermaneuverability, range, and multirole capability with low-observable shaping. 3D thrust vectoring supports high-angle-of-attack maneuvers.",
+    "weapons": "Designed to carry R-77M and R-74M2 air-to-air missiles internally, along with air-to-surface weapons such as Kh-59MK2 and other guided munitions depending on configuration.",
+    "crew": "1",
+    "ceiling": "66,000 ft (approx.)",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Sukhoi_Design_Bureau%2C_054%2C_Sukhoi_T-50_%28Su-57_prototype%29_%2849581303977%29.jpg/1280px-Sukhoi_Design_Bureau%2C_054%2C_Sukhoi_T-50_%28Su-57_prototype%29_%2849581303977%29.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sukhoi%20T-50%2C%20Russia%20-%20Air%20Force%20AN2308066.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sukhoi%20Su-57%20(T-50)%20at%20MAKS-2017.jpg?width=1280"
+    ]
+  },
+  {
+    "slug": "su35",
+    "country": "russia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Russian_Air_Force%2C_RF-81719%2C_Sukhoi_Su-35S_%2849581740157%29.jpg/1280px-Russian_Air_Force%2C_RF-81719%2C_Sukhoi_Su-35S_%2849581740157%29.jpg",
+    "image_alt": "Russian Air Force Sukhoi Su-35S fighter jet",
+    "maker": "Sukhoi",
+    "name": "Su-35S Flanker-E",
+    "desc": "A deeply upgraded 4++ generation Flanker, famous for thrust-vectoring agility and a powerful radar that can track multiple targets at long range.",
+    "role": "Air Superiority",
+    "speed": "Mach 2.25",
+    "range": "3,600 km",
+    "first_flight": "2008",
+    "armament": [
+      "R-77-1",
+      "R-73",
+      "Kh-31"
+    ],
+    "full_name": "Sukhoi Su-35S Flanker-E",
+    "generation": "4++ generation",
+    "service": "2014",
+    "engine": "2 ? Saturn AL-41F1S afterburning turbofans with 3D thrust vectoring",
+    "engine_detail": "AL-41F1S engines provide strong thrust and 3D thrust-vectoring nozzles, enabling exceptional maneuverability and high performance across the flight envelope.",
+    "flight": "The Su-35S is renowned for supermaneuverability and long-range air combat capability. Its powerful radar and large payload support both air-superiority and strike missions.",
+    "weapons": "Carries R-77-1/R-77, R-73/R-74 air-to-air missiles and a range of air-to-surface weapons including Kh-31 and guided bombs, plus a 30 mm GSh-30-1 cannon.",
+    "crew": "1",
+    "ceiling": "59,000 ft (approx.)",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Russian_Air_Force%2C_RF-81719%2C_Sukhoi_Su-35S_%2849581740157%29.jpg/1280px-Russian_Air_Force%2C_RF-81719%2C_Sukhoi_Su-35S_%2849581740157%29.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sukhoi%20Su-35S%20(2).jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/MAKS%20Airshow%202015%20(20601567804).jpg?width=1280"
+    ]
+  },
+  {
+    "slug": "su30",
+    "country": "russia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Sukhoi_Su-30SM_in_flight_2014.jpg/1280px-Sukhoi_Su-30SM_in_flight_2014.jpg",
+    "image_alt": "Su-30SM fighter jet in flight",
+    "maker": "Sukhoi / Irkut",
+    "name": "Su-30SM Flanker-H",
+    "desc": "A twin-seat multirole Flanker variant used widely by Russian forces, balancing air-to-air reach with credible ground-attack capability.",
+    "role": "Multirole",
+    "speed": "Mach 2.0",
+    "range": "3,000 km",
+    "first_flight": "2012 (SM)",
+    "armament": [
+      "R-77-1",
+      "R-73",
+      "Kh-31"
+    ],
+    "full_name": "Sukhoi Su-30SM Flanker-H",
+    "generation": "4+ / 4++ generation",
+    "service": "2014 (Russia, SM)",
+    "engine": "2 ? Saturn AL-31FP afterburning turbofans with thrust vectoring",
+    "engine_detail": "The AL-31FP engines provide thrust vectoring for enhanced maneuverability and reliable performance for multirole operations.",
+    "flight": "The Su-30SM is a versatile twin-seat multirole fighter with long range and good maneuverability, used for air defense, escort, and strike missions.",
+    "weapons": "Carries R-77-1, R-73/74 family missiles, Kh-31, Kh-29, guided bombs, and other munitions. Equipped with a 30 mm GSh-30-1 cannon.",
+    "crew": "2",
+    "ceiling": "56,800 ft (approx.)",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Sukhoi_Su-30SM_in_flight_2014.jpg/1280px-Sukhoi_Su-30SM_in_flight_2014.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sukhoi%20Su-30SM%20MAKS-2013.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sukhoi%20Su-30SM%20at%20the%20MAKS-2013%20(01).jpg?width=1280"
+    ]
+  },
+  {
+    "slug": "mig35",
+    "country": "russia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Mikoyan-Gurevich_MiG-35_MAKS%272007_Pichugin.jpg/1280px-Mikoyan-Gurevich_MiG-35_MAKS%272007_Pichugin.jpg",
+    "image_alt": "MiG-35 fighter jet at MAKS airshow",
+    "maker": "Mikoyan",
+    "name": "MiG-35 Fulcrum-F",
+    "desc": "The latest Fulcrum derivative, offering modern avionics, an AESA radar option, and flexible air-to-air and strike loadouts in a lighter package.",
+    "role": "Multirole",
+    "speed": "Mach 2.25",
+    "range": "2,000 km",
+    "first_flight": "2016",
+    "armament": [
+      "R-77",
+      "R-73",
+      "Kh-35"
+    ],
+    "full_name": "Mikoyan MiG-35 Fulcrum-F",
+    "generation": "4++ generation",
+    "service": "2019 (limited)",
+    "engine": "2 ? Klimov RD-33MK afterburning turbofans",
+    "engine_detail": "RD-33MK engines deliver increased thrust and improved reliability over earlier RD-33 variants, supporting the MiG-35's multirole mission set.",
+    "flight": "The MiG-35 is an agile light-to-medium multirole fighter with modern avionics and optional AESA radar, intended for both air combat and strike missions.",
+    "weapons": "Can employ R-77 and R-73 series air-to-air missiles, Kh-35/Kh-38 class weapons (configuration dependent), guided bombs, rockets, and a 30 mm GSh-30-1 cannon.",
+    "crew": "1?2",
+    "ceiling": "57,000 ft (approx.)",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Mikoyan-Gurevich_MiG-35_MAKS%272007_Pichugin.jpg/1280px-Mikoyan-Gurevich_MiG-35_MAKS%272007_Pichugin.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/MAKS-2017part1-044.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/1MiG-35.jpg?width=1280"
+    ]
+  },
+  {
+    "slug": "su34",
+    "country": "russia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/MAKS2015part1-10_%28cropped%29.jpg/1280px-MAKS2015part1-10_%28cropped%29.jpg",
+    "image_alt": "Su-34 strike fighter in flight",
+    "maker": "Sukhoi",
+    "name": "Su-34 Fullback",
+    "desc": "A rugged twin-seat strike fighter built for deep interdiction, carrying a heavy payload of precision-guided munitions over long distances.",
+    "role": "Strike Fighter",
+    "speed": "Mach 1.8",
+    "range": "4,000 km",
+    "first_flight": "1990",
+    "armament": [
+      "R-77-1",
+      "R-73",
+      "Kh-59MK2"
+    ],
+    "full_name": "Sukhoi Su-34 Fullback",
+    "generation": "4+ generation",
+    "service": "2014",
+    "engine": "2 ? Saturn AL-31FM1 afterburning turbofans",
+    "engine_detail": "AL-31FM1 engines provide the thrust needed for heavy strike loads and long-range missions, with good reliability for tactical bomber operations.",
+    "flight": "The Su-34 is optimized for strike and interdiction with a side-by-side cockpit, long range, and strong payload. It prioritizes stability and survivability over dogfighting agility.",
+    "weapons": "Can carry R-77-1 and R-73 for self-defense, plus Kh-59MK2, Kh-31, guided bombs, rockets, and other air-to-surface munitions. It has a 30 mm GSh-30-1 cannon.",
+    "crew": "2",
+    "ceiling": "56,000 ft (approx.)",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/MAKS2015part1-10_%28cropped%29.jpg/1280px-MAKS2015part1-10_%28cropped%29.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Russian%20Air%20Force%20Sukhoi%20Su-34.jpg?width=1280",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Su-34%20at%20the%202013%20MAKS.jpg?width=1280"
+    ]
+  }
+]

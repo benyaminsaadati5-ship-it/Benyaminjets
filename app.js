@@ -133,6 +133,37 @@
 
   setupFilters();
 
+  // ---------- Jet card navigation ----------
+  function setupJetCardLinks() {
+    const cards = document.querySelectorAll('.jet-card[data-href]');
+    cards.forEach(function (card) {
+      const href = card.getAttribute('data-href');
+      if (!href) return;
+
+      card.addEventListener('click', function (e) {
+        // Let normal link clicks work (including middle-click/ctrl-click)
+        if (e.target.closest('a, button')) return;
+        window.location.href = href;
+      });
+
+      card.addEventListener('keydown', function (e) {
+        if (e.target.closest('a, button')) return;
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          window.location.href = href;
+        }
+      });
+
+      // Make the card keyboard-focusable without stealing focus from inner link
+      if (!card.hasAttribute('tabindex')) card.setAttribute('tabindex', '0');
+      card.setAttribute('role', 'link');
+      const nameEl = card.querySelector('.jet-name');
+      if (nameEl) card.setAttribute('aria-label', 'Open ' + nameEl.textContent.trim() + ' profile');
+    });
+  }
+
+  setupJetCardLinks();
+
   // ---------- Smooth in-page anchor fallback (for older browsers) ----------
   // Modern browsers handle this via CSS scroll-behavior, but we keep native behavior.
   // Also ensures header offset isn't an issue by relying on scroll-margin-top in CSS if needed.

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page not found | Air Dominance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0a0d12;--ink:#eef2f7;--muted:#aab6c6;--accent:#d6a85a;--line:rgba(255,255,255,.1)}
+    *{box-sizing:border-box} body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 20px;background:var(--bg);color:var(--ink);font-family:'Source Sans 3',sans-serif}
+    .nf{max-width:680px;text-align:center}
+    .nf-code{font-family:'Oswald',sans-serif;font-size:88px;color:var(--accent);line-height:1;margin:0 0 10px}
+    .nf-title{font-family:'Oswald',sans-serif;font-size:34px;text-transform:uppercase;margin:0 0 14px}
+    .nf-text{color:var(--muted);line-height:1.8;margin:0 0 28px}
+    .nf-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 24px;font-family:'Oswald',sans-serif;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:1px solid transparent}
+    .btn-primary{background:var(--accent);color:#111418}.btn-ghost{color:var(--ink);border-color:rgba(255,255,255,.28)}
+  </style>
+</head>
+<body>
+  <main class="nf">
+    <p class="nf-code">404</p>
+    <h1 class="nf-title">Page not found</h1>
+    <p class="nf-text">The page you?re looking for doesn?t exist or was moved. Use the button below to return to the Air Dominance home page.</p>
+    <div class="nf-actions">
+      <a class="btn btn-primary" id="home-link" href="./index.html">Go to home</a>
+      <a class="btn btn-ghost" id="jets-link" href="./index.html#jets">View fighter jets</a>
+    </div>
+  </main>
+  <script>
+    (function () {
+      var path = window.location.pathname;
+      // For GitHub Pages project sites (/repo-name/...) keep the repo base.
+      var parts = path.split('/').filter(Boolean);
+      var base = './';
+      if (parts.length > 0 && window.location.hostname.endsWith('github.io')) {
+        base = '/' + parts[0] + '/';
+      }
+      document.getElementById('home-link').setAttribute('href', base + 'index.html');
+      document.getElementById('jets-link').setAttribute('href', base + 'index.html#jets');
+    })();
+  </script>
+</body>
+</html>
