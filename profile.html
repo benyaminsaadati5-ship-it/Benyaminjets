@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manage your Air Dominance profile.">
+  <title>Profile | Air Dominance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+  <header class="site-header scrolled" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html" aria-label="Air Dominance home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L13.2 8.5L20 9.5L14.5 13.2L16 20L12 16.2L8 20L9.5 13.2L4 9.5L10.8 8.5L12 2Z" fill="currentColor" opacity="0.9"/>
+            <path d="M2 12H7M17 12H22" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">AIR<span class="brand-accent">DOMINANCE</span></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html#jets" class="nav-link">Fighter Jets</a>
+        <a href="index.html#missiles" class="nav-link">Missiles</a>
+        <a href="index.html#gallery" class="nav-link">Gallery</a>
+        <a href="index.html#compare" class="nav-link">Compare</a>
+        <a href="index.html" class="nav-link nav-link-pill">Home</a>
+        <div class="auth-actions" id="auth-actions">
+          <a class="auth-link" href="login.html">Log in</a>
+          <a class="auth-link auth-link-primary" href="signup.html">Sign up</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  
+  <main class="auth-page-main">
+    <section class="auth-page-hero" style="min-height:auto; align-items:flex-start; padding-top:44px;">
+      <div class="auth-page-bg" aria-hidden="true"></div>
+      <div class="auth-page-grid" aria-hidden="true"></div>
+      <div class="container" style="position:relative; z-index:1;">
+        <div style="margin-bottom:28px;">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>User profile</span></p>
+          <h1 class="hero-title" style="font-size:clamp(36px,6vw,72px); margin-bottom:10px;">Your <span class="hero-title-accent">Profile</span></h1>
+          <p class="hero-lead" style="margin-bottom:0; max-width:700px;">Manage your Air Dominance account details. Changes are saved locally on this device.</p>
+        </div>
+
+        <div class="profile-grid">
+          <aside class="profile-card">
+            <div class="profile-avatar-wrap" id="profile-avatar-wrap">
+              <span class="profile-avatar-initials" id="profile-avatar-fallback">U</span>
+            </div>
+            <h2 class="profile-name" id="profile-display-name">User</h2>
+            <p class="profile-email" id="profile-display-email">?</p>
+            <div class="profile-meta">
+              <div class="profile-meta-row">
+                <strong>Member since</strong>
+                <span id="profile-member-since">?</span>
+              </div>
+              <div class="profile-meta-row">
+                <strong>Account storage</strong>
+                <span>This browser (local storage)</span>
+              </div>
+            </div>
+          </aside>
+
+          <div class="profile-panels">
+            <div class="profile-panel">
+              <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Profile details</span></p>
+              <h2 class="profile-panel-title">Edit profile</h2>
+              <p class="profile-panel-sub">Update your username, email, and profile picture.</p>
+              <div class="auth-error" id="profile-error" role="alert" aria-live="polite"></div>
+              <div class="auth-success" id="profile-success" aria-live="polite"></div>
+              <form class="profile-form" id="profile-form" novalidate>
+                <div class="auth-field">
+                  <label class="auth-label">Profile picture</label>
+                  <div class="avatar-upload-row">
+                    <div class="avatar-preview" id="avatar-preview"><span id="avatar-preview-fallback">U</span></div>
+                    <div class="avatar-upload-controls">
+                      <input class="avatar-file-input" id="avatar-input" type="file" accept="image/png,image/jpeg,image/webp,image/gif">
+                      <button type="button" class="avatar-remove-btn" id="avatar-remove">Remove photo</button>
+                      <p class="auth-hint">Optional. PNG/JPG/WEBP/GIF, max 500 KB (stored locally).</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="profile-form-grid">
+                  <div class="auth-field">
+                    <label class="auth-label" for="profile-username">Username</label>
+                    <input class="auth-input" id="profile-username" type="text" maxlength="24" required>
+                  </div>
+                  <div class="auth-field">
+                    <label class="auth-label" for="profile-email">Email</label>
+                    <input class="auth-input" id="profile-email" type="email" required>
+                  </div>
+                </div>
+                <div class="profile-actions">
+                  <button class="btn btn-primary" type="submit" id="profile-save">Save changes</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="profile-panel">
+              <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Security</span></p>
+              <h2 class="profile-panel-title">Change password</h2>
+              <p class="profile-panel-sub">Use at least 8 characters. Your password is hashed before storage.</p>
+              <div class="auth-error" id="password-error" role="alert" aria-live="polite"></div>
+              <div class="auth-success" id="password-success" aria-live="polite"></div>
+              <form class="profile-form" id="password-form" novalidate>
+                <div class="auth-field">
+                  <label class="auth-label" for="current-password">Current password</label>
+                  <div class="auth-input-row">
+                    <input class="auth-input" id="current-password" type="password" autocomplete="current-password" required>
+                    <button class="auth-toggle-pass" type="button" data-toggle-pass="current-password">Show</button>
+                  </div>
+                </div>
+                <div class="profile-form-grid">
+                  <div class="auth-field">
+                    <label class="auth-label" for="new-password">New password</label>
+                    <div class="auth-input-row">
+                      <input class="auth-input" id="new-password" type="password" autocomplete="new-password" required>
+                      <button class="auth-toggle-pass" type="button" data-toggle-pass="new-password">Show</button>
+                    </div>
+                  </div>
+                  <div class="auth-field">
+                    <label class="auth-label" for="confirm-new-password">Confirm new password</label>
+                    <div class="auth-input-row">
+                      <input class="auth-input" id="confirm-new-password" type="password" autocomplete="new-password" required>
+                      <button class="auth-toggle-pass" type="button" data-toggle-pass="confirm-new-password">Show</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="profile-actions">
+                  <button class="btn btn-primary" type="submit" id="password-save">Update password</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="profile-panel">
+              <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Session</span></p>
+              <h2 class="profile-panel-title">Log out</h2>
+              <p class="profile-panel-sub">Log out of your account on this device.</p>
+              <div class="profile-actions">
+                <button class="auth-btn-secondary" type="button" id="profile-logout">Log out</button>
+                <a class="auth-btn-secondary" href="index.html" style="text-decoration:none;">Back to home</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand brand-footer">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L13.2 8.5L20 9.5L14.5 13.2L16 20L12 16.2L8 20L9.5 13.2L4 9.5L10.8 8.5L12 2Z" fill="currentColor" opacity="0.9"/>
+            </svg>
+          </span>
+          <span class="brand-name">AIR<span class="brand-accent">DOMINANCE</span></span>
+        </div>
+        <p class="footer-tagline">Russian &amp; American fighter jets, explored.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html#jets">Fighter Jets</a>
+        <a href="index.html#missiles">Missiles</a>
+        <a href="index.html#gallery">Gallery</a>
+        <a href="index.html#compare">Compare</a>
+        <a href="index.html#about">About</a>
+      </div>
+      <div class="footer-meta">
+        <p>&copy; 2026 Air Dominance. Educational showcase.</p>
+        <p class="footer-meta-small">Images via Wikimedia Commons.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="auth.js?v=1"></script>
+  <script src="detail.js?v=2"></script>
+  
+<script>
+(function () {
+  function $(id) { return document.getElementById(id); }
+  function show(el, msg) { if (!el) return; el.textContent = msg; el.classList.toggle('show', !!msg); }
+
+  const user = window.ADAuth.requireAuth('profile.html');
+  if (!user) return;
+
+  let pendingAvatar = user.avatar || '';
+  let avatarRemoved = false;
+
+  function renderProfile(u) {
+    $('profile-display-name').textContent = u.username;
+    $('profile-display-email').textContent = u.email;
+    $('profile-member-since').textContent = window.ADAuth.formatJoinDate(u.createdAt);
+    $('profile-username').value = u.username;
+    $('profile-email').value = u.email;
+    renderAvatar(u.avatar, u.username);
+  }
+
+  function renderAvatar(avatar, username) {
+    const wrap = $('profile-avatar-wrap');
+    const preview = $('avatar-preview');
+    const initials = window.ADAuth.getInitials(username);
+    if (avatar) {
+      wrap.innerHTML = '<img class="profile-avatar-img" src="' + avatar + '" alt="Profile picture">';
+      preview.innerHTML = '<img src="' + avatar + '" alt="Profile picture preview">';
+    } else {
+      wrap.innerHTML = '<span class="profile-avatar-initials">' + window.ADAuth.escapeHTML(initials) + '</span>';
+      preview.innerHTML = '<span>' + window.ADAuth.escapeHTML(initials) + '</span>';
+    }
+  }
+
+  // Toggle password buttons
+  document.querySelectorAll('[data-toggle-pass]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const input = document.getElementById(btn.getAttribute('data-toggle-pass'));
+      if (!input) return;
+      const showPass = input.type === 'password';
+      input.type = showPass ? 'text' : 'password';
+      btn.textContent = showPass ? 'Hide' : 'Show';
+    });
+  });
+
+  // Avatar upload
+  $('avatar-input').addEventListener('change', function (e) {
+    const file = e.target.files && e.target.files[0];
+    if (!file) return;
+    if (file.size > 500 * 1024) {
+      show($('profile-error'), 'Image is too large. Please choose an image under 500 KB.');
+      e.target.value = '';
+      return;
+    }
+    const reader = new FileReader();
+    reader.onload = function () {
+      pendingAvatar = String(reader.result || '');
+      avatarRemoved = false;
+      renderAvatar(pendingAvatar, $('profile-username').value || user.username);
+      show($('profile-error'), '');
+    };
+    reader.readAsDataURL(file);
+  });
+
+  $('avatar-remove').addEventListener('click', function () {
+    pendingAvatar = '';
+    avatarRemoved = true;
+    $('avatar-input').value = '';
+    renderAvatar('', $('profile-username').value || user.username);
+  });
+
+  // Save profile
+  $('profile-form').addEventListener('submit', async function (e) {
+    e.preventDefault();
+    show($('profile-error'), ''); show($('profile-success'), '');
+    const btn = $('profile-save');
+    btn.disabled = true; btn.textContent = 'Saving...';
+    try {
+      const updated = await window.ADAuth.updateProfile({
+        username: $('profile-username').value,
+        email: $('profile-email').value,
+        avatar: avatarRemoved ? '' : pendingAvatar
+      });
+      pendingAvatar = updated.avatar || '';
+      avatarRemoved = false;
+      renderProfile(updated);
+      window.ADAuth.initAuthUI();
+      show($('profile-success'), 'Profile updated successfully.');
+    } catch (err) {
+      show($('profile-error'), err.message || 'Could not update profile.');
+    } finally {
+      btn.disabled = false; btn.textContent = 'Save changes';
+    }
+  });
+
+  // Change password
+  $('password-form').addEventListener('submit', async function (e) {
+    e.preventDefault();
+    show($('password-error'), ''); show($('password-success'), '');
+    const currentPassword = $('current-password').value;
+    const newPassword = $('new-password').value;
+    const confirm = $('confirm-new-password').value;
+    if (newPassword !== confirm) { show($('password-error'), 'New passwords do not match.'); return; }
+    const btn = $('password-save');
+    btn.disabled = true; btn.textContent = 'Updating...';
+    try {
+      await window.ADAuth.changePassword({ currentPassword: currentPassword, newPassword: newPassword });
+      $('password-form').reset();
+      show($('password-success'), 'Password updated successfully.');
+    } catch (err) {
+      show($('password-error'), err.message || 'Could not update password.');
+    } finally {
+      btn.disabled = false; btn.textContent = 'Update password';
+    }
+  });
+
+  // Logout
+  $('profile-logout').addEventListener('click', function () {
+    window.ADAuth.logout();
+    window.location.href = 'index.html';
+  });
+
+  renderProfile(user);
+})();
+</script>
+
+</body>
+</html>

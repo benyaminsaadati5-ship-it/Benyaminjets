@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a free Air Dominance account.">
+  <title>Sign Up | Air Dominance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+  <header class="site-header scrolled" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html" aria-label="Air Dominance home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L13.2 8.5L20 9.5L14.5 13.2L16 20L12 16.2L8 20L9.5 13.2L4 9.5L10.8 8.5L12 2Z" fill="currentColor" opacity="0.9"/>
+            <path d="M2 12H7M17 12H22" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">AIR<span class="brand-accent">DOMINANCE</span></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html#jets" class="nav-link">Fighter Jets</a>
+        <a href="index.html#missiles" class="nav-link">Missiles</a>
+        <a href="index.html#gallery" class="nav-link">Gallery</a>
+        <a href="index.html#compare" class="nav-link">Compare</a>
+        <a href="index.html" class="nav-link nav-link-pill">Home</a>
+        <div class="auth-actions" id="auth-actions">
+          <a class="auth-link" href="login.html">Log in</a>
+          <a class="auth-link auth-link-primary" href="signup.html">Sign up</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  
+  <main class="auth-page-main">
+    <section class="auth-page-hero">
+      <div class="auth-page-bg" aria-hidden="true"></div>
+      <div class="auth-page-grid" aria-hidden="true"></div>
+      <div class="container auth-layout">
+        <div class="auth-intro">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Free account</span></p>
+          <h1 class="hero-title">Join Air <span class="hero-title-accent">Dominance</span></h1>
+          <p class="hero-lead">Create a free account with your email, username, and password. No paid services and no verification code required.</p>
+        </div>
+        <div class="auth-panel">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Account registration</span></p>
+          <h2 class="auth-panel-title">Sign up</h2>
+          <p class="auth-panel-sub">Create your profile in a few seconds.</p>
+
+          <div class="auth-error" id="signup-error" role="alert" aria-live="polite"></div>
+
+          <form class="auth-form" id="signup-form" novalidate>
+            <div class="auth-field">
+              <label class="auth-label" for="signup-username">Username</label>
+              <input class="auth-input" id="signup-username" name="username" type="text" autocomplete="username" placeholder="e.g. Maverick" maxlength="24" required>
+              <p class="auth-hint">3?24 characters. Letters, numbers, spaces, _ and -.</p>
+            </div>
+            <div class="auth-field">
+              <label class="auth-label" for="signup-email">Email</label>
+              <input class="auth-input" id="signup-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            </div>
+            <div class="auth-field">
+              <label class="auth-label" for="signup-password">Password</label>
+              <div class="auth-input-row">
+                <input class="auth-input" id="signup-password" name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" required>
+                <button class="auth-toggle-pass" type="button" data-toggle-pass="signup-password">Show</button>
+              </div>
+              <p class="auth-hint">Minimum 8 characters.</p>
+            </div>
+            <div class="auth-field">
+              <label class="auth-label" for="signup-confirm">Confirm password</label>
+              <div class="auth-input-row">
+                <input class="auth-input" id="signup-confirm" name="confirm" type="password" autocomplete="new-password" placeholder="Repeat password" required>
+                <button class="auth-toggle-pass" type="button" data-toggle-pass="signup-confirm">Show</button>
+              </div>
+            </div>
+            <button class="btn btn-primary auth-submit" type="submit" id="signup-submit">Create account</button>
+          </form>
+
+          <p class="auth-alt">Already have an account? <a href="login.html" id="go-login">Log in</a></p>
+          <p class="auth-note">Free, no verification code, no paid service. Passwords are hashed (PBKDF2) before being saved to your browser's local storage.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand brand-footer">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L13.2 8.5L20 9.5L14.5 13.2L16 20L12 16.2L8 20L9.5 13.2L4 9.5L10.8 8.5L12 2Z" fill="currentColor" opacity="0.9"/>
+            </svg>
+          </span>
+          <span class="brand-name">AIR<span class="brand-accent">DOMINANCE</span></span>
+        </div>
+        <p class="footer-tagline">Russian &amp; American fighter jets, explored.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html#jets">Fighter Jets</a>
+        <a href="index.html#missiles">Missiles</a>
+        <a href="index.html#gallery">Gallery</a>
+        <a href="index.html#compare">Compare</a>
+        <a href="index.html#about">About</a>
+      </div>
+      <div class="footer-meta">
+        <p>&copy; 2026 Air Dominance. Educational showcase.</p>
+        <p class="footer-meta-small">Images via Wikimedia Commons.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="auth.js?v=1"></script>
+  <script src="detail.js?v=2"></script>
+  
+<script>
+(function () {
+  function $(id) { return document.getElementById(id); }
+  function show(el, msg) { if (!el) return; el.textContent = msg; el.classList.toggle('show', !!msg); }
+  function getNext() {
+    const p = new URLSearchParams(window.location.search);
+    const next = p.get('next');
+    if (!next) return 'profile.html';
+    // allow only local pages
+    if (/^https?:/i.test(next) || next.indexOf('//') === 0) return 'profile.html';
+    return next;
+  }
+
+  // Toggle password buttons
+  document.querySelectorAll('[data-toggle-pass]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const input = document.getElementById(btn.getAttribute('data-toggle-pass'));
+      if (!input) return;
+      const showPass = input.type === 'password';
+      input.type = showPass ? 'text' : 'password';
+      btn.textContent = showPass ? 'Hide' : 'Show';
+    });
+  });
+
+  // LOGIN
+  const loginForm = $('login-form');
+  if (loginForm) {
+    if (window.ADAuth.redirectIfLoggedIn(getNext())) return;
+    const err = $('login-error');
+    const submit = $('login-submit');
+    const next = getNext();
+    const goSignup = $('go-signup');
+    if (goSignup && next && next !== 'profile.html') goSignup.href = 'signup.html?next=' + encodeURIComponent(next);
+
+    loginForm.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      show(err, '');
+      submit.disabled = true; submit.textContent = 'Logging in...';
+      try {
+        await window.ADAuth.login({
+          email: $('login-email').value,
+          password: $('login-password').value
+        });
+        window.location.href = next;
+      } catch (error) {
+        show(err, error.message || 'Login failed.');
+      } finally {
+        submit.disabled = false; submit.textContent = 'Log in';
+      }
+    });
+  }
+
+  // SIGNUP
+  const signupForm = $('signup-form');
+  if (signupForm) {
+    if (window.ADAuth.redirectIfLoggedIn(getNext())) return;
+    const err = $('signup-error');
+    const submit = $('signup-submit');
+    const next = getNext();
+    const goLogin = $('go-login');
+    if (goLogin && next && next !== 'profile.html') goLogin.href = 'login.html?next=' + encodeURIComponent(next);
+
+    signupForm.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      show(err, '');
+      const password = $('signup-password').value;
+      const confirm = $('signup-confirm').value;
+      if (password !== confirm) { show(err, 'Passwords do not match.'); return; }
+      submit.disabled = true; submit.textContent = 'Creating account...';
+      try {
+        await window.ADAuth.register({
+          username: $('signup-username').value,
+          email: $('signup-email').value,
+          password: password
+        });
+        window.location.href = next;
+      } catch (error) {
+        show(err, error.message || 'Sign up failed.');
+      } finally {
+        submit.disabled = false; submit.textContent = 'Create account';
+      }
+    });
+  }
+})();
+</script>
+
+</body>
+</html>

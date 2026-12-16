@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <!-- Top navigation -->
@@ -32,6 +32,10 @@
         <a href="#gallery" class="nav-link">Gallery</a>
         <a href="#compare" class="nav-link">Compare</a>
         <a href="#about" class="nav-link nav-link-pill">About</a>
+        <div class="auth-actions" id="auth-actions">
+          <a class="auth-link" href="login.html">Log in</a>
+          <a class="auth-link auth-link-primary" href="signup.html">Sign up</a>
+        </div>
       </div>
     </nav>
   </header>
@@ -959,6 +963,7 @@
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M12 5L6 11M12 5L18 11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </button>
 
+  <script src="auth.js?v=1"></script>
   <script src="app.js?v=2"></script>
 </body>
 </html>
